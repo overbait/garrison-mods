@@ -1,12 +1,12 @@
 # Mods by overbait
 
-These twelve versions are already available from the Garrison catalog. Their existing ZIPs and checksums stay valid. Future versions can be hosted here after enrollment.
+These are the twelve releases offered by overbait. Use the default [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog) for reviewed updates. For the Gods is hosted here. Existing central ZIPs remain available at their original URLs. A new release may appear here before catalog approval.
 
 | Mod | Version | Category |
 | --- | --- | --- |
 | [Brass: Birmingham](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/brass_birmingham_p0-v0.0.43-mp16.1/brass_birmingham_p0-0.0.43-mp16.1.zip) | 0.0.43-mp16.1 | games-scenarios |
 | [OverFootball](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/football_45_bundle-v0.9.3/football_45_bundle-0.9.3.zip) | 0.9.3 | games-scenarios |
-| [For the Gods](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/for_the_gods_archipelago-v0.3.6/for_the_gods_archipelago-0.3.6.zip) | 0.3.6 | games-scenarios |
+| [For the Gods](https://github.com/overbait/garrison-mods/releases/tag/for_the_gods_archipelago-v0.3.7) | 0.3.7 | games-scenarios |
 | [Game Enhancements+ (GE+)](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/game_enchancements_r06-v0.0.28/game_enchancements_r06-0.0.28.zip) | 0.0.28 | enhancements |
 | [Zombie Plague](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/halloween_research_combat_02-v0.23.0-rc.13/halloween_research_combat_02-0.23.0-rc.13.zip) | 0.23.0-rc.13 | games-scenarios |
 | [Modding Showcase](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/modding_showcase_full-v0.1.2/modding_showcase_full-0.1.2.zip) | 0.1.2 | games-scenarios |
@@ -19,9 +19,11 @@ These twelve versions are already available from the Garrison catalog. Their exi
 
 ## Publishing a new version
 
+The [catalog registry](https://github.com/AOE-Garrison/garrison-mod-catalog/blob/main/publishers.json) defines which IDs this repository can offer. Each new version goes through a separate review. Other authors can [request enrollment](https://github.com/AOE-Garrison/garrison-mod-catalog/issues/new?template=publisher.yml) for their own repository.
+
 Keep your project private if you prefer. This distribution repository holds a list of the exact versions you choose to offer. Players continue to use the normal Garrison catalog. Only a public distribution repository with public stable release assets can supply new downloads to players.
 
-## First release
+### Release steps
 
 1. Package your mod in Blender Tools. Set the version, summary, credits, changes and cover in **Mod Project → Build & Package**. Keep the ZIP outside this checkout.
 2. Select that ZIP with **Author repository → Select Packaged ZIP** in Blender or the following command. Python 3.11+ is sufficient for the scripts. Use a valid Garrison ZIP with its original name.
