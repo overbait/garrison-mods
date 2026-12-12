@@ -9,14 +9,14 @@
       "version": "0.9.3"
     },
     "for_the_gods_archipelago": {
-      "sha256": "0ede483a0fdafc17f82184d6023f124d4075f0c96aab3aec62a5d63cd6bc637c",
+      "sha256": "dcf10a25e4d197ce68e8cceec5e18805809e1ab795d89932f740c914dc2add46",
       "tags": [
         "board-game",
         "turn-based",
         "solo",
         "multiplayer"
       ],
-      "version": "0.3.7"
+      "version": "0.3.8"
     },
     "game_enchancements_r06": {
       "sha256": "cd63f4fe5cabf1b9fbe2c0d599015e0d8b9ad0c67ffc1226ab0582c6dd841d9c",
