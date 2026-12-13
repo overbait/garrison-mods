@@ -58,8 +58,8 @@
       "version": "0.1.1"
     },
     "ultimate_skies": {
-      "sha256": "0c16cae4d7e4485fd6084856d39514fbd7c6c002a56aea9202446fce6cce8b05",
-      "version": "0.1.3"
+      "sha256": "3a3a2330d9d414493a75ae38b28b31692e294bb5b2ea97102fc8d44ca286a2dc",
+      "version": "0.1.4"
     }
   },
   "schema": "garrison.publisher/v1"
