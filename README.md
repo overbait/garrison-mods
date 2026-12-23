@@ -4,15 +4,15 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 
 | Mod | Version | Category | Catalog status |
 |---|---|---|---|
-| [Brass: Birmingham](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/brass_birmingham_p0-v0.0.43-mp16.1/brass_birmingham_p0-0.0.43-mp16.1.zip) | 0.0.43-mp16.1 | games-scenarios | In catalog |
+| [Brass: Birmingham](https://github.com/overbait/garrison-mods/releases/download/brass_birmingham_p0-v0.0.44/brass_birmingham_p0-0.0.44.zip) | 0.0.44 | games-scenarios | In catalog |
 | [OverFootball](https://github.com/overbait/garrison-mods/releases/download/football_45_bundle-v0.9.4/football_45_bundle-0.9.4.zip) | 0.9.4 | games-scenarios | In catalog |
 | [For the Gods](https://github.com/overbait/garrison-mods/releases/download/for_the_gods_archipelago-v0.3.9/for_the_gods_archipelago-0.3.9.zip) | 0.3.9 | games-scenarios | In catalog |
 | [Game Enhancements+ (GE+)](https://github.com/overbait/garrison-mods/releases/download/game_enchancements_r06-v0.0.29/game_enchancements_r06-0.0.29.zip) | 0.0.29 | enhancements | In catalog |
 | [Zombie Plague](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/halloween_research_combat_02-v0.23.0-rc.13/halloween_research_combat_02-0.23.0-rc.13.zip) | 0.23.0-rc.13 | games-scenarios | In catalog |
-| [Modding Showcase](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/modding_showcase_full-v0.1.2/modding_showcase_full-0.1.2.zip) | 0.1.2 | games-scenarios | In catalog |
+| [Modding Showcase](https://github.com/overbait/garrison-mods/releases/download/modding_showcase_full-v0.2.1/modding_showcase_full-0.2.1.zip) | 0.2.1 | games-scenarios | In catalog |
 | [In-game player colors](https://github.com/overbait/garrison-mods/releases/download/player_colors-v0.1.1/player_colors-0.1.1.zip) | 0.1.1 | ui | In catalog |
-| [Ram Napkin Race](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/ram_napkin_race-v0.9.11/ram_napkin_race-0.9.11.zip) | 0.9.11 | games-scenarios | In catalog |
-| [Santa Claus in Trouble](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/santa_level_1_movement_lab-v0.1.0-rc.14/santa_level_1_movement_lab-0.1.0-rc.14.zip) | 0.1.0-rc.14 | games-scenarios | In catalog |
+| [Ram Napkin Race](https://github.com/overbait/garrison-mods/releases/download/ram_napkin_race-v0.11.0/ram_napkin_race-0.11.0.zip) | 0.11.0 | games-scenarios | In catalog |
+| [Santa Claus in Trouble](https://github.com/overbait/garrison-mods/releases/download/santa_level_1_movement_lab-v0.1.1/santa_level_1_movement_lab-0.1.1.zip) | 0.1.1 | games-scenarios | In catalog |
 | [Spherical World](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/spherical_world-v0.1.3/spherical_world-0.1.3.zip) | 0.1.3 | enhancements | In catalog |
 | [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.0) | 0.4.0 | ui | In catalog |
 | [In-game UI Colors](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/ui_colors-v0.1.1/ui_colors-0.1.1.zip) | 0.1.1 | ui | In catalog |
