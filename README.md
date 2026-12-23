@@ -10,13 +10,13 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 | [Game Enhancements+ (GE+)](https://github.com/overbait/garrison-mods/releases/download/game_enchancements_r06-v0.0.29/game_enchancements_r06-0.0.29.zip) | 0.0.29 | enhancements | Awaiting review |
 | [Zombie Plague](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/halloween_research_combat_02-v0.23.0-rc.13/halloween_research_combat_02-0.23.0-rc.13.zip) | 0.23.0-rc.13 | games-scenarios | In catalog |
 | [Modding Showcase](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/modding_showcase_full-v0.1.2/modding_showcase_full-0.1.2.zip) | 0.1.2 | games-scenarios | In catalog |
-| [In-game player colors](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/player_colors-v0.1.0/player_colors-0.1.0.zip) | 0.1.0 | ui | In catalog |
+| [In-game player colors](https://github.com/overbait/garrison-mods/releases/download/player_colors-v0.1.1/player_colors-0.1.1.zip) | 0.1.1 | ui | Awaiting review |
 | [Ram Napkin Race](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/ram_napkin_race-v0.9.11/ram_napkin_race-0.9.11.zip) | 0.9.11 | games-scenarios | In catalog |
 | [Santa Claus in Trouble](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/santa_level_1_movement_lab-v0.1.0-rc.14/santa_level_1_movement_lab-0.1.0-rc.14.zip) | 0.1.0-rc.14 | games-scenarios | In catalog |
 | [Spherical World](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/spherical_world-v0.1.3/spherical_world-0.1.3.zip) | 0.1.3 | enhancements | In catalog |
 | [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.0) | 0.4.0 | ui | In catalog |
 | [In-game UI Colors](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/ui_colors-v0.1.1/ui_colors-0.1.1.zip) | 0.1.1 | ui | In catalog |
-| [Ultimate Skies](https://github.com/overbait/garrison-mods/releases/download/ultimate_skies-v0.1.4/ultimate_skies-0.1.4.zip) | 0.1.4 | enhancements | In catalog |
+| [Ultimate Skies](https://github.com/overbait/garrison-mods/releases/download/ultimate_skies-v0.1.5/ultimate_skies-0.1.5.zip) | 0.1.5 | enhancements | Awaiting review |
 
 Install Taunt Wheel through Catalog → UI in Garrison. Its release page lists all four files.
 
