@@ -1,12 +1,12 @@
 {
   "mods": {
     "brass_birmingham_p0": {
-      "sha256": "bdbb793851d8f9adbfcf5931f52996203467b048f0fb575cb6a0dbc800d6d385",
+      "sha256": "f5e5c27766baffb5735bb252b926fca95d9e50ba959771c6edbaae872b4e35da",
       "tags": [
         "map",
         "tuning-pack"
       ],
-      "version": "0.0.44"
+      "version": "0.0.45"
     },
     "football_45_bundle": {
       "sha256": "ff8aa16b708453457e408c7fe2dc5ed3265073ae9d48055c900fe10a2e264ce2",
