@@ -5,8 +5,12 @@
       "version": "0.0.43-mp16.1"
     },
     "football_45_bundle": {
-      "sha256": "2e3af5700e1a15cf024680b08a8b1eeacf96b9c638a941c8453f0467fc03b928",
-      "version": "0.9.3"
+      "sha256": "ff8aa16b708453457e408c7fe2dc5ed3265073ae9d48055c900fe10a2e264ce2",
+      "tags": [
+        "map",
+        "tuning-pack"
+      ],
+      "version": "0.9.4"
     },
     "for_the_gods_archipelago": {
       "sha256": "446c97820bcaafbb519a34e3e350668040ba198478ca291b9ff984fc07927cac",
