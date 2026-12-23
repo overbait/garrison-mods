@@ -8,7 +8,7 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 | [OverFootball](https://github.com/overbait/garrison-mods/releases/download/football_45_bundle-v0.9.4/football_45_bundle-0.9.4.zip) | 0.9.4 | games-scenarios | In catalog |
 | [For the Gods](https://github.com/overbait/garrison-mods/releases/download/for_the_gods_archipelago-v0.3.9/for_the_gods_archipelago-0.3.9.zip) | 0.3.9 | games-scenarios | In catalog |
 | [Game Enhancements+ (GE+)](https://github.com/overbait/garrison-mods/releases/download/game_enchancements_r06-v0.0.29/game_enchancements_r06-0.0.29.zip) | 0.0.29 | enhancements | In catalog |
-| [Zombie Plague](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/halloween_research_combat_02-v0.23.0-rc.13/halloween_research_combat_02-0.23.0-rc.13.zip) | 0.23.0-rc.13 | games-scenarios | In catalog |
+| [Zombie Plague](https://github.com/overbait/garrison-mods/releases/download/halloween_research_combat_02-v0.23.3/halloween_research_combat_02-0.23.3.zip) | 0.23.3 | games-scenarios | In catalog |
 | [Modding Showcase](https://github.com/overbait/garrison-mods/releases/download/modding_showcase_full-v0.2.1/modding_showcase_full-0.2.1.zip) | 0.2.1 | games-scenarios | In catalog |
 | [In-game player colors](https://github.com/overbait/garrison-mods/releases/download/player_colors-v0.1.1/player_colors-0.1.1.zip) | 0.1.1 | ui | In catalog |
 | [Ram Napkin Race](https://github.com/overbait/garrison-mods/releases/download/ram_napkin_race-v0.11.0/ram_napkin_race-0.11.0.zip) | 0.11.0 | games-scenarios | In catalog |
