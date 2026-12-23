@@ -45,12 +45,12 @@
       "version": "0.23.4"
     },
     "modding_showcase_full": {
-      "sha256": "694706a6aaa965822eba995b54a1657864fd1368ab79210357edd8435fa40f5d",
+      "sha256": "2f698382d53291e384c04becd6a41483490dc476d0a6662be016eaa7c6aff427",
       "tags": [
         "game-mode",
         "tuning-pack"
       ],
-      "version": "0.2.1"
+      "version": "0.2.2"
     },
     "player_colors": {
       "sha256": "f012af055196f6aba3d29e7ebec2abf715c73e2bfe1dec677a6677e01f1ca451",
