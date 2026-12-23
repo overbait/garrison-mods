@@ -91,8 +91,11 @@
       "version": "0.4.1"
     },
     "ui_colors": {
-      "sha256": "0397fa1eda0ac04e5e9438d20df5a8dbd0136076b33addf8f408c26aaea046ac",
-      "version": "0.1.1"
+      "sha256": "88fd8c8f503e09f91bfd300a257177c50fe25189039e4cf38263c72eaa37dd58",
+      "tags": [
+        "ui-colors"
+      ],
+      "version": "0.1.2"
     },
     "ultimate_skies": {
       "sha256": "b1b3a6da0bb2d36197dfccf388a483aeafbb92de243a3108c1eae8f98653324c",
