@@ -41,8 +41,11 @@
       "version": "0.1.2"
     },
     "player_colors": {
-      "sha256": "4966651b9d4a16c9310566b2e412c9d524f3f7ddc53bba48af8f2da0e163e9ea",
-      "version": "0.1.0"
+      "sha256": "f012af055196f6aba3d29e7ebec2abf715c73e2bfe1dec677a6677e01f1ca451",
+      "tags": [
+        "player-colors"
+      ],
+      "version": "0.1.1"
     },
     "ram_napkin_race": {
       "sha256": "8dd2c8ba7fd49b25a2d4fd6278a61136b1b8408bf9d6612f8981b747f980e8b2",
