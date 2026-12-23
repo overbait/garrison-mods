@@ -29,12 +29,12 @@
       "version": "0.3.10"
     },
     "game_enchancements_r06": {
-      "sha256": "02ce9c72d07de5a5dde5c0e3249ccec78b339a55938a69af1ba59e80a39e18a9",
+      "sha256": "fa58db12879f003ac12cc17696de17c3c73193d1f8dd840525a2e39a56339fba",
       "tags": [
         "game-mode",
         "tuning-pack"
       ],
-      "version": "0.0.29"
+      "version": "0.0.30"
     },
     "halloween_research_combat_02": {
       "sha256": "c504b316547c7c2ba4958278f1f0aa195554ba760f5301088b94ecc193702300",
