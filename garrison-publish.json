@@ -69,12 +69,12 @@
       "version": "0.11.0"
     },
     "santa_level_1_movement_lab": {
-      "sha256": "d9dee2e224af2b48f997fc3d1c48a64d500fed49dd5082ae388577cfe8f269c1",
+      "sha256": "d49c0ede7389c4a390fa0ff09aefd2bb9c08d556efd0157109f62346aaa18c8b",
       "tags": [
         "map",
         "tuning-pack"
       ],
-      "version": "0.1.1"
+      "version": "0.1.2"
     },
     "spherical_world": {
       "sha256": "60ab761c41982a21bdca804cfe5637b488d022c7d09a55153a0854a2ee752332",
