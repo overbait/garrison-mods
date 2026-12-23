@@ -37,8 +37,12 @@
       "version": "0.0.29"
     },
     "halloween_research_combat_02": {
-      "sha256": "560693177eefac5b81b263922eef951bcdabe41caa1e1415fcf01fe5f51a19a2",
-      "version": "0.23.0-rc.13"
+      "sha256": "c504b316547c7c2ba4958278f1f0aa195554ba760f5301088b94ecc193702300",
+      "tags": [
+        "map",
+        "tuning-pack"
+      ],
+      "version": "0.23.3"
     },
     "modding_showcase_full": {
       "sha256": "694706a6aaa965822eba995b54a1657864fd1368ab79210357edd8435fa40f5d",
