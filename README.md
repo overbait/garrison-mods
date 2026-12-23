@@ -13,8 +13,8 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 | [In-game player colors](https://github.com/overbait/garrison-mods/releases/download/player_colors-v0.1.1/player_colors-0.1.1.zip) | 0.1.1 | ui | In catalog |
 | [Ram Napkin Race](https://github.com/overbait/garrison-mods/releases/download/ram_napkin_race-v0.11.0/ram_napkin_race-0.11.0.zip) | 0.11.0 | games-scenarios | In catalog |
 | [Santa Claus in Trouble](https://github.com/overbait/garrison-mods/releases/download/santa_level_1_movement_lab-v0.1.1/santa_level_1_movement_lab-0.1.1.zip) | 0.1.1 | games-scenarios | In catalog |
-| [Spherical World](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/spherical_world-v0.1.3/spherical_world-0.1.3.zip) | 0.1.3 | enhancements | In catalog |
-| [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.0) | 0.4.0 | ui | In catalog |
+| [Spherical World](https://github.com/overbait/garrison-mods/releases/download/spherical_world-v0.1.4/spherical_world-0.1.4.zip) | 0.1.4 | enhancements | In catalog |
+| [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.1) | 0.4.1 | ui | In catalog |
 | [In-game UI Colors](https://github.com/AOE-Garrison/garrison-mod-catalog/releases/download/ui_colors-v0.1.1/ui_colors-0.1.1.zip) | 0.1.1 | ui | In catalog |
 | [Ultimate Skies](https://github.com/overbait/garrison-mods/releases/download/ultimate_skies-v0.1.5/ultimate_skies-0.1.5.zip) | 0.1.5 | enhancements | In catalog |
 
