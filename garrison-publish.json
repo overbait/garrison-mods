@@ -68,8 +68,12 @@
       "version": "0.1.1"
     },
     "ultimate_skies": {
-      "sha256": "3a3a2330d9d414493a75ae38b28b31692e294bb5b2ea97102fc8d44ca286a2dc",
-      "version": "0.1.4"
+      "sha256": "b647ae6abe40c908371a0484f295b40fd4b213402e780878752290c1388abc95",
+      "tags": [
+        "game-mode",
+        "tuning-pack"
+      ],
+      "version": "0.1.5"
     }
   },
   "schema": "garrison.publisher/v1"
