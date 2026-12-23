@@ -9,14 +9,16 @@
       "version": "0.9.3"
     },
     "for_the_gods_archipelago": {
-      "sha256": "dcf10a25e4d197ce68e8cceec5e18805809e1ab795d89932f740c914dc2add46",
+      "sha256": "446c97820bcaafbb519a34e3e350668040ba198478ca291b9ff984fc07927cac",
       "tags": [
         "board-game",
         "turn-based",
         "solo",
-        "multiplayer"
+        "multiplayer",
+        "map",
+        "tuning-pack"
       ],
-      "version": "0.3.8"
+      "version": "0.3.9"
     },
     "game_enchancements_r06": {
       "sha256": "02ce9c72d07de5a5dde5c0e3249ccec78b339a55938a69af1ba59e80a39e18a9",
