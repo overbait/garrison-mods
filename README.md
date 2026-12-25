@@ -14,11 +14,11 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 | [Ram Napkin Race](https://github.com/overbait/garrison-mods/releases/download/ram_napkin_race-v0.11.0/ram_napkin_race-0.11.0.zip) | 0.11.0 | games-scenarios | In catalog |
 | [Santa Claus in Trouble](https://github.com/overbait/garrison-mods/releases/download/santa_level_1_movement_lab-v0.1.2/santa_level_1_movement_lab-0.1.2.zip) | 0.1.2 | games-scenarios | In catalog |
 | [Spherical World](https://github.com/overbait/garrison-mods/releases/download/spherical_world-v0.1.4/spherical_world-0.1.4.zip) | 0.1.4 | enhancements | In catalog |
-| [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.1) | 0.4.1 | ui | In catalog |
+| [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.2) | 0.4.2 | ui | In catalog |
 | [UI Colors](https://github.com/overbait/garrison-mods/releases/download/ui_colors-v0.1.2/ui_colors-0.1.2.zip) | 0.1.2 | ui | In catalog |
 | [Ultimate Skies](https://github.com/overbait/garrison-mods/releases/download/ultimate_skies-v0.1.7/ultimate_skies-0.1.7.zip) | 0.1.7 | enhancements | In catalog |
 
-Install Taunt Wheel through Catalog → UI in Garrison. Its release page lists all four files.
+For Taunt Wheel 0.4.2, update Garrison to 0.2.7 or later and sync the catalog. Install it through **Catalog → UI**. If the wheel is already installed, switch it off under **Installed**, choose **Update mod** and enable it again. Your shortcut carries over. Restart the game to use Home with the bundled renderer.
 
 ## Publishing a new version
 
