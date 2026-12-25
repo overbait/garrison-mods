@@ -16,7 +16,7 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 | [Spherical World](https://github.com/overbait/garrison-mods/releases/download/spherical_world-v0.1.4/spherical_world-0.1.4.zip) | 0.1.4 | enhancements | In catalog |
 | [Taunt Wheel](https://github.com/overbait/garrison-mods/releases/tag/taunt_wheel-v0.4.1) | 0.4.1 | ui | In catalog |
 | [UI Colors](https://github.com/overbait/garrison-mods/releases/download/ui_colors-v0.1.2/ui_colors-0.1.2.zip) | 0.1.2 | ui | In catalog |
-| [Ultimate Skies](https://github.com/overbait/garrison-mods/releases/download/ultimate_skies-v0.1.6/ultimate_skies-0.1.6.zip) | 0.1.6 | enhancements | In catalog |
+| [Ultimate Skies](https://github.com/overbait/garrison-mods/releases/download/ultimate_skies-v0.1.7/ultimate_skies-0.1.7.zip) | 0.1.7 | enhancements | In catalog |
 
 Install Taunt Wheel through Catalog → UI in Garrison. Its release page lists all four files.
 
