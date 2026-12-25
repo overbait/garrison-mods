@@ -84,11 +84,11 @@
       "version": "0.1.4"
     },
     "taunt_wheel": {
-      "sha256": "0c650b26690f0c4c7662c5639ce23e3f77555ab698c56635b5317286ffc1117f",
+      "sha256": "449f831a775cd80779e0e3545301bc57a28ba4785fdc672f6174a2394afdaea2",
       "tags": [
         "ui"
       ],
-      "version": "0.4.1"
+      "version": "0.4.2"
     },
     "ui_colors": {
       "sha256": "88fd8c8f503e09f91bfd300a257177c50fe25189039e4cf38263c72eaa37dd58",
