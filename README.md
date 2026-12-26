@@ -7,7 +7,7 @@ Use the [Garrison catalog](https://github.com/AOE-Garrison/garrison-mod-catalog)
 | [Brass: Birmingham](https://github.com/overbait/garrison-mods/releases/download/brass_birmingham_p0-v0.0.45/brass_birmingham_p0-0.0.45.zip) | 0.0.45 | games-scenarios | In catalog |
 | [OverFootball](https://github.com/overbait/garrison-mods/releases/download/football_45_bundle-v0.9.5/football_45_bundle-0.9.5.zip) | 0.9.5 | games-scenarios | In catalog |
 | [For the Gods](https://github.com/overbait/garrison-mods/releases/download/for_the_gods_archipelago-v0.3.10/for_the_gods_archipelago-0.3.10.zip) | 0.3.10 | games-scenarios | In catalog |
-| [Game Enhancements+](https://github.com/overbait/garrison-mods/releases/download/game_enchancements_r06-v0.0.30/game_enchancements_r06-0.0.30.zip) | 0.0.30 | enhancements | In catalog |
+| [Game Enhancements+](https://github.com/overbait/garrison-mods/releases/download/game_enchancements_r06-v0.0.35/game_enchancements_r06-0.0.35.zip) | 0.0.35 | enhancements | In catalog |
 | [Zombie Plague](https://github.com/overbait/garrison-mods/releases/download/halloween_research_combat_02-v0.23.4/halloween_research_combat_02-0.23.4.zip) | 0.23.4 | games-scenarios | In catalog |
 | [Modding Showcase](https://github.com/overbait/garrison-mods/releases/download/modding_showcase_full-v0.2.2/modding_showcase_full-0.2.2.zip) | 0.2.2 | games-scenarios | In catalog |
 | [Player Colors](https://github.com/overbait/garrison-mods/releases/download/player_colors-v0.1.2/player_colors-0.1.2.zip) | 0.1.2 | ui | In catalog |
