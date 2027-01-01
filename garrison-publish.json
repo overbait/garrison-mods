@@ -60,13 +60,13 @@
       "version": "0.1.2"
     },
     "ram_napkin_race": {
-      "sha256": "3dbc3dc4d478323e5dd48b979cbef0688fe10554e608dc837999a6d8875d187f",
+      "sha256": "61a410febd757b0db3d331ed30f41e5ce8e039e4e3e42b40ca4e9088717b10fd",
       "tags": [
         "map",
         "game-mode",
         "tuning-pack"
       ],
-      "version": "0.11.0"
+      "version": "0.11.1"
     },
     "santa_level_1_movement_lab": {
       "sha256": "d49c0ede7389c4a390fa0ff09aefd2bb9c08d556efd0157109f62346aaa18c8b",
